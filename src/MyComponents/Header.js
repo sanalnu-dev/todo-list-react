@@ -5,7 +5,7 @@ export default function Header(props) {
   return (
     <nav className="navbar navbar-expand-lg bg-white border-bottom">
       <div className="container-fluid">
-        <Link className="navbar-brand" to="/">{props.title}</Link>
+        <Link className="navbar-brand" to ="/">{props.title}</Link>
         <button
           className="navbar-toggler"
           type="button"
